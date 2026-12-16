@@ -1282,3 +1282,307 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.16-05.51.35:458][730]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2026.12.16-05.51.35:458][730]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.16-05.51.35:458][730]AssetCheck: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統 Validating asset
+[2026.12.16-05.52.36:022][ 11]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1352.575928
+[2026.12.16-05.52.37:023][ 14]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-05.52.37:023][ 14]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1353.243652, Update Interval: 315.782349
+[2026.12.16-05.58.16:770][ 33]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1693.322998
+[2026.12.16-05.58.17:772][ 36]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-05.58.17:772][ 36]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1693.989990, Update Interval: 349.656067
+[2026.12.16-06.00.42:245][608]LogEditorTransaction: Undo Add Node
+[2026.12.16-06.00.45:580][892]LogEditorTransaction: Undo Add Node
+[2026.12.16-06.01.48:743][ 32]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2026.12.16-06.01.48:746][ 32]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/恐怖遊戲/關卡/恐怖遊戲關卡' took 0.022
+[2026.12.16-06.01.48:746][ 32]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統] ([2] browsable assets)...
+[2026.12.16-06.01.48:746][ 32]OBJ SavePackage: Finished generating thumbnails for package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統]
+[2026.12.16-06.01.48:761][ 32]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/恐怖遊戲/BP/BPC/BPC_耐力系統_Auto2
+[2026.12.16-06.01.48:761][ 32]LogSavePackage: Moving '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/BPC_耐力系統_Auto22A800312402CC3E4466D6299E9441571.tmp' to '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/Autosaves/Game/恐怖遊戲/BP/BPC/BPC_耐力系統_Auto2.uasset'
+[2026.12.16-06.01.48:762][ 32]LogFileHelpers: Auto-saving content packages took 0.016
+[2026.12.16-06.04.48:354][919]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2084.911133
+[2026.12.16-06.04.49:353][922]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-06.04.49:353][922]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2085.577637, Update Interval: 303.922241
+[2026.12.16-06.10.36:738][164]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2433.296143
+[2026.12.16-06.10.37:740][168]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-06.10.37:740][168]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2433.963623, Update Interval: 300.703156
+[2026.12.16-06.16.25:822][212]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2782.380371
+[2026.12.16-06.16.26:823][214]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-06.16.26:823][215]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2783.047363, Update Interval: 320.101929
+[2026.12.16-06.22.23:555][284]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3140.113770
+[2026.12.16-06.22.24:554][288]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-06.22.24:554][288]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3140.780273, Update Interval: 327.433685
+[2026.12.16-06.28.41:945][419]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3518.501953
+[2026.12.16-06.28.42:947][423]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-06.28.42:947][423]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3519.169434, Update Interval: 305.008087
+[2026.12.16-06.32.00:674][ 16]LogDerivedDataCache: C:/Users/user/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.12.16-06.34.15:879][558]LogSlate: Window 'BPC_耐力系統' being destroyed
+[2026.12.16-06.34.15:882][558]LogSlate: Window 'BPC_耐力系統' being destroyed
+[2026.12.16-06.34.15:886][558]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-06.34.15:886][558]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-06.34.15:925][558]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2026.12.16-06.34.37:286][227]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3873.838623
+[2026.12.16-06.34.37:540][250]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-06.34.37:541][250]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3874.086426, Update Interval: 358.551575
+[2026.12.16-06.34.52:578][942]LogSlate: Window 'Editor Preferences' being destroyed
+[2026.12.16-06.34.52:582][942]LogSlate: Window 'Editor Preferences' being destroyed
+[2026.12.16-06.34.54:972][143]LogSlate: External Image Picker: DecompressImage failed
+[2026.12.16-06.34.55:234][151]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_1
+[2026.12.16-06.34.59:154][558]LogSlate: Window 'Project Settings' being destroyed
+[2026.12.16-06.34.59:157][558]LogSlate: Window 'Project Settings' being destroyed
+[2026.12.16-06.35.05:432][150]LogSlate: Took 0.003879 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/NotoNaskhArabicUI-Regular.ttf' (144K)
+[2026.12.16-06.35.06:454][259]LogSlate: FontCache flush requested. Reason: Culture for localization was changed
+[2026.12.16-06.35.06:454][259]LogSlate: FontCache flush requested. Reason: Culture for localization was changed
+[2026.12.16-06.35.06:893][259]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Editor/zh/Editor.locres' could not be opened for reading!
+[2026.12.16-06.35.06:893][259]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/EditorTutorials/zh/EditorTutorials.locres' could not be opened for reading!
+[2026.12.16-06.35.06:893][259]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Keywords/zh/Keywords.locres' could not be opened for reading!
+[2026.12.16-06.35.06:893][259]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Category/zh/Category.locres' could not be opened for reading!
+[2026.12.16-06.35.06:893][259]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/ToolTips/zh/ToolTips.locres' could not be opened for reading!
+[2026.12.16-06.35.06:893][259]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/PropertyNames/zh/PropertyNames.locres' could not be opened for reading!
+[2026.12.16-06.35.06:893][259]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Engine/zh/Engine.locres' could not be opened for reading!
+[2026.12.16-06.35.06:893][259]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/OnlineSubsystem/Content/Localization/OnlineSubsystem/zh/OnlineSubsystem.locres' could not be opened for reading!
+[2026.12.16-06.35.06:893][259]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/OnlineSubsystemUtils/Content/Localization/OnlineSubsystemUtils/zh/OnlineSubsystemUtils.locres' could not be opened for reading!
+[2026.12.16-06.35.06:893][259]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/MetaHuman/MetaHumanSDK/Content/Localization/MetaHumanSDK/zh/MetaHumanSDK.locres' could not be opened for reading!
+[2026.12.16-06.35.06:893][259]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/IOS/OnlineSubsystemIOS/Content/Localization/OnlineSubsystemIOS/zh/OnlineSubsystemIOS.locres' could not be opened for reading!
+[2026.12.16-06.35.06:893][259]LogTextLocalizationResource: LocRes '../../../Engine/Plugins/Online/Android/OnlineSubsystemGooglePlay/Content/Localization/OnlineSubsystemGooglePlay/zh/OnlineSubsystemGooglePlay.locres' could not be opened for reading!
+[2026.12.16-06.35.06:936][259]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-06.35.06:951][259]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-06.35.06:956][260]LogSlate: Took 0.000180 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2026.12.16-06.35.06:958][260]LogSlate: Took 0.000919 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' (3848K)
+[2026.12.16-06.35.06:958][260]LogSlate: Took 0.000142 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2026.12.16-06.35.06:961][260]LogSlate: Took 0.000127 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2026.12.16-06.35.06:961][260]LogSlate: Took 0.000070 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansMono.ttf' (77K)
+[2026.12.16-06.35.07:588][334]LogSlate: Window '编辑器偏好设置' being destroyed
+[2026.12.16-06.35.07:591][334]LogSlate: Window '编辑器偏好设置' being destroyed
+[2026.12.16-06.35.12:465][822]LogSlate: Window '内容浏览器' being destroyed
+[2026.12.16-06.35.12:468][822]LogSlate: Window '内容浏览器' being destroyed
+[2026.12.16-06.36.07:637][720]LogShaderCompilers: Display: ================================================
+[2026.12.16-06.36.07:637][720]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.16-06.36.07:637][720]LogShaderCompilers: Display: Total job queries 330, among them cache hits 33 (10.00%), DDC hits 233 (70.61%), Duplicates 62 (18.79%)
+[2026.12.16-06.36.07:638][720]LogShaderCompilers: Display: Tracking 235 distinct input hashes that result in 133 distinct outputs (56.60%)
+[2026.12.16-06.36.07:638][720]LogShaderCompilers: Display: RAM used: 1.13 MiB of 1.60 GiB budget. Usage: 0.07%
+[2026.12.16-06.36.07:638][720]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.16-06.36.07:638][720]LogShaderCompilers: Display: Shaders Compiled: 2
+[2026.12.16-06.36.07:638][720]LogShaderCompilers: Display: Jobs assigned 2, completed 2 (100%)
+[2026.12.16-06.36.07:638][720]LogShaderCompilers: Display: Time job spent in pending queue: average 0.09 s, longest 0.09 s
+[2026.12.16-06.36.07:638][720]LogShaderCompilers: Display: Job execution time: average 0.41 s, max 0.41 s
+[2026.12.16-06.36.07:638][720]LogShaderCompilers: Display: Job life time (pending + execution): average 0.50 s, max 0.50
+[2026.12.16-06.36.07:638][720]LogShaderCompilers: Display: Shader code size: total 13.988 KiB, numShaders 2, average 6.994 KiB, min 6.379 KiB, max 7.609 KiB
+[2026.12.16-06.36.07:638][720]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 0.50 s
+[2026.12.16-06.36.07:638][720]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.00%
+[2026.12.16-06.36.07:638][720]LogShaderCompilers: Display: Jobs were issued in 2 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.16-06.36.07:638][720]LogShaderCompilers: Display: Average processing rate: 3.98 jobs/sec
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: Total thread time: 0.521 s
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: Total thread preprocess time: 5.123 s
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: Percentage time preprocessing: 983.06%
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: Effective parallelization: 1.04 (times faster than compiling all shaders on one thread). Compare with number of workers: 12 - 0.086423
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled    1 times, average 0.31 sec, max 0.31 sec, min 0.31 sec)
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy (compiled    1 times, average 0.21 sec, max 0.21 sec, min 0.21 sec)
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display:                                 FLandscapePhysicalMaterialPS (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display:                                                 FLumenCardVS (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display:                                                 FLumenCardPS (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 59.05% of total time (compiled    1 times, average 0.31 sec, max 0.31 sec, min 0.31 sec)
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 40.95% of total time (compiled    1 times, average 0.21 sec, max 0.21 sec, min 0.21 sec)
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display:                                                 FLumenCardVS - 0.00% of total time (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display:                                                 FLumenCardPS - 0.00% of total time (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display:                                      FLandscapeGrassWeightPS - 0.00% of total time (compiled    0 times, average 0.00 sec, max 0.00 sec, min 0.00 sec)
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: === Material stats ===
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: Materials Translated:    142
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: Material Total Translate Time: 0.06 s
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: Material Translation Only: 0.03 s (52%)
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (2%)
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: Material Cache Hits: 21 (15%)
+[2026.12.16-06.36.07:639][720]LogShaderCompilers: Display: ================================================
+[2026.12.16-06.41.07:574][356]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4264.121582
+[2026.12.16-06.41.07:820][386]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-06.41.07:820][386]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4264.359863, Update Interval: 359.306000
+[2026.12.16-06.44.32:843][230]LogStreaming: Display: FlushAsyncLoading(527): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-06.44.36:340][230]LogInterchangeEngine: [等待处理] 正在导入
+[2026.12.16-06.44.36:340][230]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/user/Desktop/圖片/進度條.png]
+[2026.12.16-06.44.36:392][232]LogStreaming: Display: FlushAsyncLoading(561): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-06.44.36:393][233]LogInterchangeImport: Display: Auto-detected grayscale, image changed to G8
+[2026.12.16-06.44.36:402][234]LogTexture: Display: 正在构建纹理：/Game/恐怖遊戲/圖片/進度條.進度條 （BGRA8, 500x25 x1x1x1）（预计所需内存：1.393375 MB），编码速度：Fast
+[2026.12.16-06.44.36:409][234]LogInterchangeEngine: Display: Interchange import completed [C:/Users/user/Desktop/圖片/進度條.png]
+[2026.12.16-06.44.36:410][234]LogInterchangeEngine: [等待处理] 正在导入 - Operation completed.
+[2026.12.16-06.44.36:410][234]LogInterchangeEngine: [成功] 导入完成
+[2026.12.16-06.44.43:738][374]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/恐怖遊戲/圖片/進度條.進度條
+[2026.12.16-06.44.44:132][374]LogDeviceProfileManager: Display: Deviceprofile Android_ASTC not found.
+[2026.12.16-06.44.44:132][374]LogDeviceProfileManager: Display: Deviceprofile Android_DXT not found.
+[2026.12.16-06.44.44:132][374]LogDeviceProfileManager: Display: Deviceprofile Android_ETC2 not found.
+[2026.12.16-06.44.44:133][374]LogDeviceProfileManager: Display: Deviceprofile Android_Multi not found.
+[2026.12.16-06.45.02:728][372]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-06.45.02:779][372]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/恐怖遊戲/圖片/進度條] ([1] browsable assets)...
+[2026.12.16-06.45.02:780][372]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/恐怖遊戲/圖片/進度條.進度條]
+[2026.12.16-06.45.02:781][372]OBJ SavePackage: Finished generating thumbnails for package [/Game/恐怖遊戲/圖片/進度條]
+[2026.12.16-06.45.02:781][372]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/恐怖遊戲/圖片/進度條" FILE="../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/圖片/進度條.uasset" SILENT=true
+[2026.12.16-06.45.02:786][372]LogSavePackage: Moving output files for package: /Game/恐怖遊戲/圖片/進度條
+[2026.12.16-06.45.02:786][372]LogSavePackage: Moving '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/進度條72893CCC46EC128F7E8C1B81F91878BC.tmp' to '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/圖片/進度條.uasset'
+[2026.12.16-06.45.02:794][372]LogFileHelpers: InternalPromptForCheckoutAndSave took 66.645 ms (total: 519.501 ms)
+[2026.12.16-06.45.02:827][372]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-06.45.02:828][372]LogContentValidation: Enabled validators:
+[2026.12.16-06.45.02:828][372]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-06.45.02:828][372]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-06.45.02:828][372]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-06.45.02:828][372]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-06.45.02:828][372]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-06.45.02:828][372]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-06.45.02:828][372]AssetCheck: /Game/恐怖遊戲/圖片/進度條 正在验证资产
+[2026.12.16-06.45.02:845][372]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.16-06.45.03:633][458]LogSlate: Window '進度條' being destroyed
+[2026.12.16-06.45.03:636][458]LogSlate: Window '進度條' being destroyed
+[2026.12.16-06.45.48:682][502]LogSlate: Took 0.000146 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/NotoNaskhArabicUI-Regular.ttf' (144K)
+[2026.12.16-06.45.50:827][737]LogSlate: FontCache flush requested. Reason: Culture for localization was changed
+[2026.12.16-06.45.51:299][737]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-06.45.51:302][737]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-06.45.51:304][738]LogSlate: Took 0.000141 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2026.12.16-06.45.51:305][738]LogSlate: Took 0.000642 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' (3848K)
+[2026.12.16-06.45.51:306][738]LogSlate: Took 0.000111 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2026.12.16-06.45.51:306][738]LogSlate: Took 0.000068 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansMono.ttf' (77K)
+[2026.12.16-06.45.51:309][738]LogSlate: Took 0.000108 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2026.12.16-06.45.52:121][828]LogSlate: Took 0.000110 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/NotoNaskhArabicUI-Regular.ttf' (144K)
+[2026.12.16-06.45.52:825][894]LogSlate: FontCache flush requested. Reason: Culture for localization was changed
+[2026.12.16-06.45.53:041][894]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-06.45.53:053][894]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-06.45.53:057][895]LogSlate: Took 0.000130 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2026.12.16-06.45.53:059][895]LogSlate: Took 0.000791 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' (3848K)
+[2026.12.16-06.45.53:062][895]LogSlate: Took 0.000103 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2026.12.16-06.45.53:063][895]LogSlate: Took 0.000098 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2026.12.16-06.45.53:064][895]LogSlate: Took 0.000049 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansMono.ttf' (77K)
+[2026.12.16-06.45.53:594][956]LogSlate: Window 'Editor Preferences' being destroyed
+[2026.12.16-06.45.53:597][956]LogSlate: Window 'Editor Preferences' being destroyed
+[2026.12.16-06.46.04:248][249]LogSlate: Window 'Pick Parent Class for New Widget Blueprint' being destroyed
+[2026.12.16-06.46.04:254][249]LogContentBrowser: Deferred new asset file creation: NewWidgetBlueprint
+[2026.12.16-06.46.04:257][249]LogContentBrowser: Creating deferred item: NewWidgetBlueprint
+[2026.12.16-06.46.04:279][251]LogContentBrowser: Renaming the item being created (Deferred Item: NewWidgetBlueprint).
+[2026.12.16-06.46.06:145][306]LogContentBrowser: Attempting asset rename: NewWidgetBlueprint -> NewWidgetBlueprint
+[2026.12.16-06.46.06:152][306]LogContentBrowser: End creating deferred item NewWidgetBlueprint
+[2026.12.16-06.46.08:965][582]LogAssetEditorSubsystem: Opening Asset editor for WidgetBlueprint /Game/恐怖遊戲/WB/NewWidgetBlueprint.NewWidgetBlueprint
+[2026.12.16-06.46.08:966][582]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_2
+[2026.12.16-06.46.08:973][582]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_3
+[2026.12.16-06.46.08:980][582]LogSlate: Warning: The command 'UMGEditor.OpenAnimDrawer' has the same default chord as 'EditorViewport.Next' [Ctrl+Shift+Space Bar]
+[2026.12.16-06.46.09:504][582]LogSlate: Took 0.000191 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2026.12.16-06.46.09:517][582]LogSlate: Took 0.003537 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2026.12.16-06.46.10:398][683]LogSlate: Window 'NewWidgetBlueprint' being destroyed
+[2026.12.16-06.46.10:401][683]LogSlate: Window 'NewWidgetBlueprint' being destroyed
+[2026.12.16-06.46.10:407][683]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-06.46.10:408][683]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-06.46.10:412][683]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-06.46.10:412][683]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-06.46.10:501][683]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2026.12.16-06.46.45:598][950]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2026.12.16-06.46.45:599][950]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/恐怖遊戲/關卡/恐怖遊戲關卡' took 0.017
+[2026.12.16-06.46.45:599][950]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/恐怖遊戲/WB/NewWidgetBlueprint] ([2] browsable assets)...
+[2026.12.16-06.46.45:601][950]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/恐怖遊戲/WB/NewWidgetBlueprint.NewWidgetBlueprint]
+[2026.12.16-06.46.45:601][950]OBJ SavePackage: Finished generating thumbnails for package [/Game/恐怖遊戲/WB/NewWidgetBlueprint]
+[2026.12.16-06.46.45:608][950]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/恐怖遊戲/WB/NewWidgetBlueprint_Auto3
+[2026.12.16-06.46.45:608][950]LogSavePackage: Moving '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/NewWidgetBlueprint_Auto3A81F92614DAF713841A49F83557435EA.tmp' to '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/Autosaves/Game/恐怖遊戲/WB/NewWidgetBlueprint_Auto3.uasset'
+[2026.12.16-06.46.45:609][950]LogFileHelpers: Auto-saving content packages took 0.009
+[2026.12.16-06.47.53:206][154]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4669.767578
+[2026.12.16-06.47.54:206][157]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-06.47.54:206][157]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4670.434570, Update Interval: 300.895416
+[2026.12.16-06.48.18:219][229]LogContentBrowser: Attempting asset rename: NewWidgetBlueprint -> NewWidgetBlueprint
+[2026.12.16-06.48.32:085][563]LogContentBrowser: Attempting asset rename: NewWidgetBlueprint -> WB_主要介面
+[2026.12.16-06.48.32:179][563]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-06.48.32:180][563]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/恐怖遊戲/WB/WB_主要介面] ([2] browsable assets)...
+[2026.12.16-06.48.32:180][563]OBJ SavePackage: Finished generating thumbnails for package [/Game/恐怖遊戲/WB/WB_主要介面]
+[2026.12.16-06.48.32:180][563]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/恐怖遊戲/WB/WB_主要介面" FILE="../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/WB/WB_主要介面.uasset" SILENT=true
+[2026.12.16-06.48.32:184][563]LogSavePackage: Moving output files for package: /Game/恐怖遊戲/WB/WB_主要介面
+[2026.12.16-06.48.32:184][563]LogSavePackage: Moving '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/WB_主要介面AC9B831B424154B34F0151917705C407.tmp' to '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/WB/WB_主要介面.uasset'
+[2026.12.16-06.48.32:189][563]LogFileHelpers: InternalPromptForCheckoutAndSave took 9.406 ms (total: 528.908 ms)
+[2026.12.16-06.48.32:214][563]LogUObjectHash: Compacting FUObjectHashTables data took   0.83ms
+[2026.12.16-06.48.32:233][563]LogUObjectHash: Compacting FUObjectHashTables data took   0.84ms
+[2026.12.16-06.48.32:252][563]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.12.16-06.48.32:294][563]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-06.48.32:294][563]LogContentValidation: Enabled validators:
+[2026.12.16-06.48.32:294][563]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-06.48.32:294][563]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-06.48.32:294][563]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-06.48.32:294][563]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-06.48.32:294][563]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-06.48.32:294][563]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-06.48.32:295][563]AssetCheck: /Game/恐怖遊戲/WB/WB_主要介面 Validating asset
+[2026.12.16-06.48.32:326][563]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.16-06.48.37:592][738]LogAssetEditorSubsystem: Opening Asset editor for WidgetBlueprint /Game/恐怖遊戲/WB/WB_主要介面.WB_主要介面
+[2026.12.16-06.48.37:592][738]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_5
+[2026.12.16-06.48.37:600][738]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_6
+[2026.12.16-06.49.29:125][471]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - (Keyboard).
+[2026.12.16-06.49.29:156][471]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - 中文繁體行列 (TSF IME).
+[2026.12.16-06.49.31:745][598]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - (Keyboard).
+[2026.12.16-06.49.31:745][598]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - 微軟注音 (TSF IME).
+[2026.12.16-06.49.32:572][683]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - (Keyboard).
+[2026.12.16-06.49.32:587][683]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - 中文繁體行列 (TSF IME).
+[2026.12.16-06.49.33:371][764]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - (Keyboard).
+[2026.12.16-06.49.33:371][764]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - 微軟注音 (TSF IME).
+[2026.12.16-06.53.36:268][ 51]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5012.828613
+[2026.12.16-06.53.36:528][ 73]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-06.53.36:529][ 73]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5013.080566, Update Interval: 312.837921
+[2026.12.16-06.54.46:337][110]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - (Keyboard).
+[2026.12.16-06.54.46:353][110]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - 中文繁體行列 (TSF IME).
+[2026.12.16-06.57.05:703][597]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - (Keyboard).
+[2026.12.16-06.57.05:703][597]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - 微軟注音 (TSF IME).
+[2026.12.16-06.57.30:091][963]LogEditorTransaction: Undo Move Anchor
+[2026.12.16-06.57.30:494][969]LogEditorTransaction: Undo Drag and Drop Widget
+[2026.12.16-06.57.31:207][ 31]LogEditorTransaction: Undo Drag and Drop Widget
+[2026.12.16-06.58.39:396][799]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - (Keyboard).
+[2026.12.16-06.58.39:409][799]LogWindowsTextInputMethodSystem: Activated input method: 中文 (繁體，台灣) - 中文繁體行列 (TSF IME).
+[2026.12.16-06.58.58:537][922]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-06.58.58:594][922]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/恐怖遊戲/WB/WB_主要介面] ([2] browsable assets)...
+[2026.12.16-06.58.58:595][922]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/恐怖遊戲/WB/WB_主要介面.WB_主要介面]
+[2026.12.16-06.58.58:595][922]OBJ SavePackage: Finished generating thumbnails for package [/Game/恐怖遊戲/WB/WB_主要介面]
+[2026.12.16-06.58.58:595][922]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/恐怖遊戲/WB/WB_主要介面" FILE="../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/WB/WB_主要介面.uasset" SILENT=true
+[2026.12.16-06.58.58:601][922]LogSavePackage: Moving output files for package: /Game/恐怖遊戲/WB/WB_主要介面
+[2026.12.16-06.58.58:601][922]LogSavePackage: Moving '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/WB_主要介面577F61234C494F5A62844083684A2824.tmp' to '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/WB/WB_主要介面.uasset'
+[2026.12.16-06.58.58:606][922]LogFileHelpers: InternalPromptForCheckoutAndSave took 69.869 ms (total: 598.777 ms)
+[2026.12.16-06.58.58:661][922]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-06.58.58:661][922]LogContentValidation: Enabled validators:
+[2026.12.16-06.58.58:661][922]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-06.58.58:661][922]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-06.58.58:661][922]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-06.58.58:661][922]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-06.58.58:661][922]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-06.58.58:661][922]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-06.58.58:661][922]AssetCheck: /Game/恐怖遊戲/WB/WB_主要介面 Validating asset
+[2026.12.16-06.58.59:270][983]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-06.58.59:310][983]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/恐怖遊戲/WB/WB_主要介面] ([2] browsable assets)...
+[2026.12.16-06.58.59:310][983]OBJ SavePackage: Finished generating thumbnails for package [/Game/恐怖遊戲/WB/WB_主要介面]
+[2026.12.16-06.58.59:310][983]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/恐怖遊戲/WB/WB_主要介面" FILE="../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/WB/WB_主要介面.uasset" SILENT=true
+[2026.12.16-06.58.59:315][983]LogSavePackage: Moving output files for package: /Game/恐怖遊戲/WB/WB_主要介面
+[2026.12.16-06.58.59:315][983]LogSavePackage: Moving '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/WB_主要介面12AE5810459B8D0D0DBD0EA9B40697EE.tmp' to '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/WB/WB_主要介面.uasset'
+[2026.12.16-06.58.59:321][983]LogFileHelpers: InternalPromptForCheckoutAndSave took 51.329 ms (total: 650.107 ms)
+[2026.12.16-06.58.59:375][983]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-06.58.59:375][983]LogContentValidation: Enabled validators:
+[2026.12.16-06.58.59:375][983]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-06.58.59:375][983]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-06.58.59:375][983]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-06.58.59:375][983]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-06.58.59:375][983]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-06.58.59:375][983]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-06.58.59:376][983]AssetCheck: /Game/恐怖遊戲/WB/WB_主要介面 Validating asset
+[2026.12.16-06.59.01:423][214]LogSlate: Window 'WB_主要介面' being destroyed
+[2026.12.16-06.59.01:426][214]LogSlate: Window 'WB_主要介面' being destroyed
+[2026.12.16-06.59.01:432][214]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-06.59.01:432][214]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-06.59.01:437][214]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-06.59.01:437][214]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-06.59.01:479][214]LogUObjectHash: Compacting FUObjectHashTables data took   0.85ms
+[2026.12.16-06.59.02:416][321]LogUObjectHash: Compacting FUObjectHashTables data took   0.82ms
+[2026.12.16-06.59.03:550][321]LogSlate: Window 'Save Content' being destroyed
+[2026.12.16-06.59.03:555][321]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-06.59.03:610][321]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統] ([2] browsable assets)...
+[2026.12.16-06.59.03:610][321]OBJ SavePackage: Finished generating thumbnails for package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統]
+[2026.12.16-06.59.03:610][321]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/恐怖遊戲/BP/BPC/BPC_耐力系統" FILE="../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/BP/BPC/BPC_耐力系統.uasset" SILENT=true
+[2026.12.16-06.59.03:623][321]LogSavePackage: Moving output files for package: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統
+[2026.12.16-06.59.03:623][321]LogSavePackage: Moving '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/BPC_耐力系統985DCBD2409360A0D6B017A59129CD7C.tmp' to '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/BP/BPC/BPC_耐力系統.uasset'
+[2026.12.16-06.59.03:628][321]LogFileHelpers: InternalPromptForCheckoutAndSave took 73.877 ms (total: 723.984 ms)
+[2026.12.16-06.59.03:676][321]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-06.59.03:676][321]LogContentValidation: Enabled validators:
+[2026.12.16-06.59.03:676][321]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-06.59.03:676][321]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-06.59.03:676][321]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-06.59.03:676][321]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-06.59.03:676][321]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-06.59.03:676][321]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-06.59.03:676][321]AssetCheck: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統 Validating asset
+[2026.12.16-06.59.40:862][707]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5377.435547
+[2026.12.16-06.59.41:862][710]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-06.59.41:862][710]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5378.100098, Update Interval: 317.488953

@@ -1182,3 +1182,103 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.16-05.30.54:196][ 83]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.16-05.30.54:196][ 83]AssetCheck: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統 Validating asset
 [2026.12.16-05.32.00:673][284]LogDerivedDataCache: C:/Users/user/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.12.16-05.34.26:806][423]LogEditorTransaction: Undo Move Nodes
+[2026.12.16-05.34.27:042][426]LogEditorTransaction: Undo Delete current selection
+[2026.12.16-05.35.43:401][977]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 339.954742
+[2026.12.16-05.35.43:668][  1]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-05.35.43:668][  1]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 340.210205, Update Interval: 306.690887
+[2026.12.16-05.36.08:122][230]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-05.36.08:178][230]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統] ([2] browsable assets)...
+[2026.12.16-05.36.08:178][230]OBJ SavePackage: Finished generating thumbnails for package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統]
+[2026.12.16-05.36.08:178][230]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/恐怖遊戲/BP/BPC/BPC_耐力系統" FILE="../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/BP/BPC/BPC_耐力系統.uasset" SILENT=true
+[2026.12.16-05.36.08:191][230]LogSavePackage: Moving output files for package: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統
+[2026.12.16-05.36.08:191][230]LogSavePackage: Moving '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/BPC_耐力系統A436E57043CAEA02D2E2148520E6DEBA.tmp' to '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/BP/BPC/BPC_耐力系統.uasset'
+[2026.12.16-05.36.08:196][230]LogFileHelpers: InternalPromptForCheckoutAndSave took 73.544 ms (total: 184.588 ms)
+[2026.12.16-05.36.08:228][230]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-05.36.08:228][230]LogContentValidation: Enabled validators:
+[2026.12.16-05.36.08:228][230]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-05.36.08:228][230]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-05.36.08:228][230]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-05.36.08:228][230]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-05.36.08:228][230]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-05.36.08:228][230]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-05.36.08:228][230]AssetCheck: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統 Validating asset
+[2026.12.16-05.36.08:340][243]LogStreaming: Display: FlushAsyncLoading(526): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-05.36.08:342][243]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-05.36.08:397][243]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統] ([2] browsable assets)...
+[2026.12.16-05.36.08:397][243]OBJ SavePackage: Finished generating thumbnails for package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統]
+[2026.12.16-05.36.08:397][243]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/恐怖遊戲/BP/BPC/BPC_耐力系統" FILE="../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/BP/BPC/BPC_耐力系統.uasset" SILENT=true
+[2026.12.16-05.36.08:409][243]LogSavePackage: Moving output files for package: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統
+[2026.12.16-05.36.08:409][243]LogSavePackage: Moving '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/BPC_耐力系統C42083E649CF1AE0B7A7458738A33CFF.tmp' to '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/BP/BPC/BPC_耐力系統.uasset'
+[2026.12.16-05.36.08:414][243]LogFileHelpers: InternalPromptForCheckoutAndSave took 72.168 ms (total: 256.757 ms)
+[2026.12.16-05.36.08:461][243]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-05.36.08:461][243]LogContentValidation: Enabled validators:
+[2026.12.16-05.36.08:461][243]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-05.36.08:461][243]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-05.36.08:461][243]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-05.36.08:461][243]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-05.36.08:461][243]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-05.36.08:461][243]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-05.36.08:461][243]AssetCheck: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統 Validating asset
+[2026.12.16-05.36.08:516][249]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-05.36.08:546][249]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統] ([2] browsable assets)...
+[2026.12.16-05.36.08:546][249]OBJ SavePackage: Finished generating thumbnails for package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統]
+[2026.12.16-05.36.08:546][249]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/恐怖遊戲/BP/BPC/BPC_耐力系統" FILE="../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/BP/BPC/BPC_耐力系統.uasset" SILENT=true
+[2026.12.16-05.36.08:559][249]LogSavePackage: Moving output files for package: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統
+[2026.12.16-05.36.08:559][249]LogSavePackage: Moving '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/BPC_耐力系統E0BB2416474F71C4421718894AB069EA.tmp' to '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/BP/BPC/BPC_耐力系統.uasset'
+[2026.12.16-05.36.08:564][249]LogFileHelpers: InternalPromptForCheckoutAndSave took 47.786 ms (total: 304.543 ms)
+[2026.12.16-05.36.08:596][249]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-05.36.08:596][249]LogContentValidation: Enabled validators:
+[2026.12.16-05.36.08:596][249]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-05.36.08:596][249]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-05.36.08:596][249]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-05.36.08:596][249]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-05.36.08:596][249]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-05.36.08:596][249]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-05.36.08:596][249]AssetCheck: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統 Validating asset
+[2026.12.16-05.40.53:527][498]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 650.079590
+[2026.12.16-05.40.54:861][502]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-05.40.54:861][502]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 651.079468, Update Interval: 336.938995
+[2026.12.16-05.44.01:809][346]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2026.12.16-05.44.01:811][346]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/恐怖遊戲/關卡/恐怖遊戲關卡' took 0.066
+[2026.12.16-05.44.01:811][346]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統] ([2] browsable assets)...
+[2026.12.16-05.44.01:811][346]OBJ SavePackage: Finished generating thumbnails for package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統]
+[2026.12.16-05.44.01:825][346]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/恐怖遊戲/BP/BPC/BPC_耐力系統_Auto1
+[2026.12.16-05.44.01:825][346]LogSavePackage: Moving '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/BPC_耐力系統_Auto1C87055D248B4EF68A3C31399A90EED83.tmp' to '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/Autosaves/Game/恐怖遊戲/BP/BPC/BPC_耐力系統_Auto1.uasset'
+[2026.12.16-05.44.01:826][346]LogFileHelpers: Auto-saving content packages took 0.015
+[2026.12.16-05.46.36:022][285]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 992.573792
+[2026.12.16-05.46.37:022][288]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-05.46.37:022][288]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 993.239258, Update Interval: 346.588959
+[2026.12.16-05.51.22:970][635]LogEditorTransaction: Undo Add Node
+[2026.12.16-05.51.35:201][727]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-05.51.35:257][727]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統] ([2] browsable assets)...
+[2026.12.16-05.51.35:257][727]OBJ SavePackage: Finished generating thumbnails for package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統]
+[2026.12.16-05.51.35:257][727]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/恐怖遊戲/BP/BPC/BPC_耐力系統" FILE="../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/BP/BPC/BPC_耐力系統.uasset" SILENT=true
+[2026.12.16-05.51.35:272][727]LogSavePackage: Moving output files for package: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統
+[2026.12.16-05.51.35:272][727]LogSavePackage: Moving '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/BPC_耐力系統7750D62140A8B435FE2136BD0605FBC2.tmp' to '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/BP/BPC/BPC_耐力系統.uasset'
+[2026.12.16-05.51.35:277][727]LogFileHelpers: InternalPromptForCheckoutAndSave took 75.461 ms (total: 380.005 ms)
+[2026.12.16-05.51.35:323][727]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-05.51.35:323][727]LogContentValidation: Enabled validators:
+[2026.12.16-05.51.35:323][727]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-05.51.35:323][727]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-05.51.35:323][727]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-05.51.35:323][727]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-05.51.35:323][727]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-05.51.35:323][727]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-05.51.35:323][727]AssetCheck: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統 Validating asset
+[2026.12.16-05.51.35:356][730]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-05.51.35:409][730]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統] ([2] browsable assets)...
+[2026.12.16-05.51.35:409][730]OBJ SavePackage: Finished generating thumbnails for package [/Game/恐怖遊戲/BP/BPC/BPC_耐力系統]
+[2026.12.16-05.51.35:409][730]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/恐怖遊戲/BP/BPC/BPC_耐力系統" FILE="../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/BP/BPC/BPC_耐力系統.uasset" SILENT=true
+[2026.12.16-05.51.35:423][730]LogSavePackage: Moving output files for package: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統
+[2026.12.16-05.51.35:423][730]LogSavePackage: Moving '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Saved/BPC_耐力系統CD3708C54A60F69DDA61A4907DB77FF4.tmp' to '../../../../../../Users/user/Documents/GitHub/HorrorGame_Ki/HorrorGame_Wendy/Content/恐怖遊戲/BP/BPC/BPC_耐力系統.uasset'
+[2026.12.16-05.51.35:428][730]LogFileHelpers: InternalPromptForCheckoutAndSave took 72.850 ms (total: 452.856 ms)
+[2026.12.16-05.51.35:458][730]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.16-05.51.35:458][730]LogContentValidation: Enabled validators:
+[2026.12.16-05.51.35:458][730]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-05.51.35:458][730]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-05.51.35:458][730]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-05.51.35:458][730]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-05.51.35:458][730]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-05.51.35:458][730]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-05.51.35:458][730]AssetCheck: /Game/恐怖遊戲/BP/BPC/BPC_耐力系統 Validating asset
